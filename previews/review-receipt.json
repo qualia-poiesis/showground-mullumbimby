@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 198272,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-mullumbimby\\dist\\showground-mullumbimby.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-mullumbimby/dist/showground-mullumbimby.10d",
     "sha256": "ad675911450bbe053e7370640605ed8fbe3b5106b4403e3e07c2c6b2f0fce354"
   },
   "textures": {
