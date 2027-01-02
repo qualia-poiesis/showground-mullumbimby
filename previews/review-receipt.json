@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 781952,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-mullumbimby\\dist\\showground-mullumbimby.10d",
+    "path": "showground-mullumbimby/dist/showground-mullumbimby.10d",
     "sha256": "ddbe6cf63dd8c87538d881d223998834bc7137a5bf61f430dc704819974c0251"
   },
   "textures": {
     "asset_key": "outputs/showground-mullumbimby.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-mullumbimby\\dist\\showground-mullumbimby.hmc",
+    "hmc_path": "showground-mullumbimby/dist/showground-mullumbimby.hmc",
     "hmc_sha256": "e3ec3d7e580fee43b7864a18a0ad09798bee1a0b1161c5555f9ded65f9518284",
     "requested": 0,
     "resident": 0
