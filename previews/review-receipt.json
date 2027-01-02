@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      246.75,
-      7.079999923706055,
-      246.75
+      251.66314697265625,
+      7.386250019073486,
+      251.66314697265625
     ],
     "bounds_min": [
-      -246.75,
-      0.0,
-      -246.75
+      -251.66314697265625,
+      -0.01589583232998848,
+      -251.66314697265625
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 984.8692626953125,
+    "camera_distance": 1004.4821166992188,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      3.5399999618530273,
+      3.6851770877838135,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 984.8692626953125,
+    "requested_camera_distance": 1004.4821166992188,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 11664,
-    "vertex_count": 5948,
+    "triangle_count": 56064,
+    "vertex_count": 28148,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 198272,
-    "path": "\\/?/<workspace>/poiesis/showground-mullumbimby/dist/showground-mullumbimby.10d",
-    "sha256": "ad675911450bbe053e7370640605ed8fbe3b5106b4403e3e07c2c6b2f0fce354"
+    "bytes": 781952,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-mullumbimby\\dist\\showground-mullumbimby.10d",
+    "sha256": "ddbe6cf63dd8c87538d881d223998834bc7137a5bf61f430dc704819974c0251"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-mullumbimby.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-mullumbimby\\dist\\showground-mullumbimby.hmc",
+    "hmc_sha256": "e3ec3d7e580fee43b7864a18a0ad09798bee1a0b1161c5555f9ded65f9518284",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 191857,
-      "camera_distance_applied": 984.8692626953125,
-      "camera_distance_requested": 984.8692626953125,
+      "bytes": 679053,
+      "camera_distance_applied": 1004.4821166992188,
+      "camera_distance_requested": 1004.4821166992188,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        3.5399999618530273,
+        3.6851770877838135,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "e076bb94e15671317e28c617e94ae61f487edaa621ff7b4ff5b76979a752e07d",
-      "width": 2048
+      "height": 768,
+      "sha256": "229d529694a1b334e7a6f5044bd2c4db6660dafc3c53e9ca2c2be433413bfd2b",
+      "width": 768
     },
     {
-      "bytes": 120680,
-      "camera_distance_applied": 984.8692626953125,
-      "camera_distance_requested": 984.8692626953125,
+      "bytes": 665580,
+      "camera_distance_applied": 1004.4821166992188,
+      "camera_distance_requested": 1004.4821166992188,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        3.5399999618530273,
+        3.6851770877838135,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "7c306d5d09e7291d7ccb4f4b6978983fa8ace25796c98396f943bd06f60a7a6e",
-      "width": 2048
+      "height": 768,
+      "sha256": "fb3b489a2f3228bb1a83fb8609e1664129fbf3c40c0d324ffacbf275a6357a3a",
+      "width": 768
     },
     {
-      "bytes": 121993,
-      "camera_distance_applied": 984.8692626953125,
-      "camera_distance_requested": 984.8692626953125,
+      "bytes": 665850,
+      "camera_distance_applied": 1004.4821166992188,
+      "camera_distance_requested": 1004.4821166992188,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        3.5399999618530273,
+        3.6851770877838135,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "dd5c84b8c50b331e2c99e4fa695dfab79fbd5b0a468f75bfed9adf49f97c60ce",
-      "width": 2048
+      "height": 768,
+      "sha256": "35ce3ab7cd20f18973137982b51dad8d3fcb054708e5a85372ca8911c7d0f33a",
+      "width": 768
     }
   ]
 }
